@@ -1,3 +1,4 @@
+
 import {
   Button,
   FormControl,
@@ -11,10 +12,10 @@ import React from 'react';
 
 interface Props {
   search: string;
-  gradeFilter: string; 
+  gradeFilter: string; // 'all' or specific grade
   sortBy: 'name' | 'age';
   sortDir: 'asc' | 'desc';
-  grades: any;
+  grades: string[]; // available grade options
   onSearchChange: (s: string) => void;
   onGradeChange: (g: string) => void;
   onSortChange: (by: 'name' | 'age', dir: 'asc' | 'desc') => void;
@@ -50,7 +51,7 @@ const StudentSearchSortFilter: React.FC<Props> = ({
           onChange={(e) => onGradeChange(e.target.value)}
         >
           <MenuItem value="all">Tất cả</MenuItem>
-          {grades.map((g:any) => (
+          {grades.map((g) => (
             <MenuItem key={g} value={g}>
               {g}
             </MenuItem>

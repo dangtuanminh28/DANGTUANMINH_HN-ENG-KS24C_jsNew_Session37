@@ -2,12 +2,12 @@ import { Card, CardContent, IconButton, Typography } from '@mui/material';
 import { Delete, Edit } from '@mui/icons-material';
 
 import React from 'react';
-import type { Student } from './types';
+import type { Student } from './type';
 
 interface Props {
   student: Student;
   onEdit: (s: Student) => void;
-  onDelete: (id: number) => void;
+  onDelete: (id: string) => void;
 }
 
 const StudentItem: React.FC<Props> = ({ student, onEdit, onDelete }) => {

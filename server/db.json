@@ -1,28 +1,28 @@
 {
   "students": [
     {
-      "id": 1,
-      "name": "Lê Văn Cường",
-      "age": 15,
-      "grade": "10A2"
-    },
-    {
       "id": 2,
-      "name": "Nguyễn Văn An",
-      "age": 16,
-      "grade": "10A1"
+      "name": "Nue",
+      "age": "10",
+      "grade": "A"
     },
     {
-      "id": 3,
-      "name": "Trần Thị Bình",
-      "age": 17,
-      "grade": "11B1"
+      "name": "Minh",
+      "age": 16,
+      "grade": "ok",
+      "id": 6
     },
     {
-      "name": "Khánh",
+      "name": "Nem",
       "age": 16,
-      "grade": "3",
-      "id": 4
+      "grade": "10a",
+      "id": 8
+    },
+    {
+      "name": "ss",
+      "age": 16,
+      "grade": "ddd",
+      "id": 9
     }
   ]
 }
